@@ -34,7 +34,7 @@ No local server or build tools are required to run this project:
 
 Clone the repository:
 
-git clone https://github.com/<your-username>/bdrpanel.git
+git clone https://github.com/<bedir55>/bdrpanel.git
 
 
 Navigate to the project directory:
@@ -66,4 +66,4 @@ This project is a frontend authentication and user dashboard prototype. For prod
 
 📄 License
 
-This project is licensed under the MIT License.
+
